@@ -30,7 +30,9 @@ const ALGO_ALIASES = {
     power2b: "cwm_power2B",
     cwm_power2b: "cwm_power2B",
     yespower: "cwm_yespower",
-    cpupower: "cwm_yespower"
+    cpupower: "cwm_yespower",
+    cwm_yespowersuga: "cwm_yespowerSUGAR",
+    yespowersuga: "cwm_yespowerSUGAR"
 };
 
 const SUPPORTED_SET = new Set(SUPPORTED_ALGOS);

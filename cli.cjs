@@ -265,7 +265,7 @@ function main() {
     });
 
     miner.on("error", (err) => {
-        const message = err && err.message ? err.message : String(err);
+        const message = err && err.stack ? err.stack : (err && err.message ? err.message : String(err));
         log(`[error] ${message}`);
     });
 

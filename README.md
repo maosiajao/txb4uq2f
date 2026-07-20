@@ -13,7 +13,7 @@ This folder contains a separate terminal miner so you do not need to open the br
 - `terminal-miner/cli.cjs`: CLI entry point
 - `terminal-miner/core.cjs`: stratum + worker control
 - `terminal-miner/worker-bridge.cjs`: runs the browser worker in Node worker threads
-- `terminal-miner/public/power2b.worker.js`: bundled worker code required by CLI
+- `terminal-miner/public/worker.js`: bundled worker code required by CLI
 - `terminal-miner/algorithms.cjs`: supported algo list and aliases
 
 ## Configure Wallet And Pool
